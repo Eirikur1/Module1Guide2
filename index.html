@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Midnight Echoes — Live</title>
+
+
+<!-- Google Fonts for bold display and readable body -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+
+<!-- Main stylesheet -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+Poster wrapper
+[Centers the poster and constrains size for typical A3 style proportions]
+-->
+<main class="stage">
+
+
+<!--
+Poster artboard
+[Grid parent. Layers are positioned via named grid areas.]
+-->
+<article class="poster" role="img" aria-label="Concert poster for Midnight Echoes at Hafnarhúsið, Reykjavík, Oct 24 at 20:00.">
+
+
+<!-- Background grid texture [pure CSS] -->
+<div class="texture" aria-hidden="true"></div>
+
+
+<!-- Accent frame using border and box-shadow [Box Model] -->
+<div class="frame" aria-hidden="true"></div>
+
+
+<!-- Rotated ribbon headline [transform + absolute positioning] -->
+<h1 class="headline" tabindex="0">
+MIDNIGHT ECHOES
+</h1>
+
+
+<!-- Flexible info block [Flexbox] -->
+<section class="info">
+<div class="when">
+<h2>OCT 24</h2>
+<p>20:00</p>
+</div>
+<div class="where">
+<h3>Hafnarhúsið</h3>
+<p>Tryggvagata 17, Reykjavík</p>
+</div>
+<div class="cta">
+<a class="button" href="#tickets" aria-label="Get tickets">TICKETS</a>
+</div>
+</section>
+
+
+<!-- Lineup grid [CSS Grid inside a card] -->
+<section class="lineup" aria-labelledby="lineup-title">
+<h2 id="lineup-title">WITH</h2>
+<ul class="acts">
+<li>NEON FJORD</li>
+<li>NORÐURGLOW</li>
+<li>POLAR STATIC</li>
+</ul>
+</section>
+
+
+<!-- Rotated sticker element [transform + hover wobble] -->
+<div class="sticker" aria-hidden="true">LIVE</div>
+
+
+<!-- Footer details [small print] -->
+<footer class="fineprint">
+<p>All ages [14+] • Doors 19:30 • Bar service on site</p>
+<p>Design by Eiríkur • No cash at door • ID required</p>
+</html>
